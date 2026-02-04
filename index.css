@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 16px;
+    line-height: 1.6;
+    background-color: #F5F5F5;
+}
+
+img {
+    width: 100%;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+.container {
+    max-width: 1000px;
+    padding: 0 20px;
+    margin: 0 auto;
+   
+}
+.p {
+    margin-bottom: 15px;
+}
+header {
+    color: white;
+}
+.section {
+    margin-bottom: 40px;
+
+}
+.hero-section {
+    text-align: center;
+    background-image: url('./images/store.jpg');
+
+    height: 360px;
+    background-position: center;
+    background-size: cover;
+    text-shadow: rgb(0, 0, 0, 0.5);
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: overlay;
+    padding: 100px;
+    margin-bottom: 30px;
+}
+
+.card {
+    padding: 20px;
+    background-color: #FFFFFF;
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
+    margin-bottom: 40px;
+}
+
+.card img {
+    width: 40%;
+}
+
+section h2 {
+    border-bottom: 3px solid orangered;
+}
+.line{
+    
+   position:relative;
+   bottom: 20px;
+   /* position: relative;
+   bottom: 100px; */
+}
+button {
+    background-color: #0066cc;
+    padding: 12px 25px;
+    border-radius: 5px;
+    margin-top: 10px;
+    border: none;
+}
+
+section h2 {
+    color: #0066cc;
+    margin-bottom: 15px; 
+}
+button a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+.why-us{
+    margin-left: 50px;
+}
+
+.Banjul{
+    width: 400px;
+    border-radius: 10px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0 auto;
+    padding: 25px 125px;
+    background-color: black;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+} 
+
+a {
+    text-decoration: #FFFFFF;
+    color: inherit;
+}
+
+.visit-us {
+    background-color: rgb(203, 229, 238);
+    padding: 30px 20px;
+    margin-block: 30px;
+}
+
+.why-choose-us {
+    margin-bottom: 30px;
+}
+footer {
+    background-color: #0D0D1A;
+    padding: 15px 25px;
+    color: white;
+    text-align: center;
+}
+
+footer a {
+    color: #FF6B35;
+}
+
+
+.page-hero {
+    background-color: #0066cc;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.contact form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.contact form input, .contact form textarea {
+    width: 100%;
+    border: 1px solid #DDDDDD;
+    padding: 10px 20px;
+    display: inline-block;
+    margin-bottom: 7px;
+}
+
+.contact-info {
+    background-color: rgb(203, 229, 238);
+    margin: 60px auto; 
+    border-radius: 10px;
+    padding: 20px;
+    
+}
